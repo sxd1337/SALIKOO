@@ -1,0 +1,180 @@
+:root{
+
+}
+
+
+*{
+    margin: 0;
+
+}
+body{
+    background: rgb(15, 14, 14);
+}
+
+a{
+    text-decoration: none;
+    color: silver;
+}
+li{
+    list-style: none;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(43, 43, 43);
+    padding: 0px 30px;
+    
+}
+
+.nav-links{
+    display: flex;
+    
+}
+
+.nav-links li a{
+    display: block;
+    padding: 15px;
+}
+.nav-links li a:hover{
+    background: silver;
+    color: black;
+    
+}
+
+
+.banner{
+    background: url(img/banner.jpg) ;
+    width: 100%;
+    padding: 80px ;
+    display: flex;
+    justify-content: center;
+    text-align: justify;
+    gap: 100px;
+    transition: transform 1s ease;
+}
+
+.banner img{
+    bottom: 30px;
+}
+.text-block{
+    padding: 20px;
+    width: 300px;
+    background: hsl(0, 0%, 50%, 20%);
+    height: 150px;
+}
+.text-block:hover{
+    color: brown;
+    background: hsl(0, 0%, 50%, 10%);
+}
+
+.absolu{
+
+}
+
+.container {
+    width: 70%;
+
+    min-height: 80vh;
+    margin: 0 auto;
+ 
+}
+
+h1 {
+    text-align: center;
+    color: gray;
+}
+
+.news {
+    width: 300px; 
+    padding: 20px;
+    text-align: justify;
+    box-shadow: 0px 0px 10px #555;
+}
+
+.ws {
+    width: 100%;
+}
+
+.flexbox {
+    display: flex;
+    flex-direction: row; 
+   
+    justify-content: center; 
+    align-items: stretch; 
+    gap: 20px;
+}
+
+.link {
+    background: gray;
+    color: #fff;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    text-align: center;
+}
+.news p{
+    color: #555;
+}
+.topp {
+    /* position: fixed; */
+    background: gray;
+    color: #fff;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    width: 100%;
+    /* left: 1800px; */
+    box-sizing: border-box;
+    text-align: center;
+
+}
+
+.img-contr{
+    height: auto;
+
+    max-width: 100%;
+    float: left;
+    
+}
+
+.popi{
+    color: gray;
+    min-width: 150px;
+    font-size: 25px;
+}
+
+.img-contr2{
+    height: auto;
+    
+    max-width: 100%;
+    float: right;
+
+}
+.contrs{
+    margin: 20px;
+    height: auto;
+}
+
+.karta-flex{
+    background: rgba(154, 154, 154, 0.166);
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.karta-flex h2{
+    color: gray;
+    text-align: center;
+}
+form p{
+    color: #555;
+}
+
